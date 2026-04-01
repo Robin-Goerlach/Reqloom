@@ -1,0 +1,42 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esult*/
+TestResults/
+artifacts/
+publish/
+AppPackages/
+packages/
+_ReSharper*/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.tmp
+*.temp
+*.dbmdl
+*.jfm
+*.pdb
+*.nupkg
+*.snupkg
+
+# Local configuration / secrets
+appsettings.Local.json
+appsettings.Development.json
+**/appsettings.Local.json
+**/appsettings.Development.json
+*.local.json
+*.secrets.json
+
+# Visual Studio generated
+Generated\ Files/
+Service References/
+UpgradeLog*.XML
+UpgradeLog*.htm
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
